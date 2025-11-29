@@ -14,7 +14,7 @@ export default function Eerror() {
         </p>
       </div>
       <Link to={"/"}>
-        <button className="btn  px-5 py-3 mt-3  text-white bg-gradient-to-r from-[#632EE3] to-[#9F62F2]">
+        <button className="btn  px-5 py-3 mt-3  text-white bg-linear-to-r from-[#632EE3] to-[#9F62F2]">
           Go Back !
         </button>
       </Link>
