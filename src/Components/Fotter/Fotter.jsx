@@ -2,6 +2,6 @@ import React from 'react'
 
 export default function Fotter() {
   return (
-    <div>Fotter</div>
+    <section className=' mx-auto sm:max-w-2xl lg:max-w-7xl sm:mx-auto lg:mx-auto'>Fotter</section>
   )
 }

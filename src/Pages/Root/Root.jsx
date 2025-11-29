@@ -5,12 +5,12 @@ import Fotter from '../../Components/Fotter/Fotter'
 
 export default function Root() {
   return (
-    <div>
+    <section className=''>
         <Nav/>
  <Outlet></Outlet>
  <Fotter/>
 
 
-    </div>
+    </section>
   )
 }
