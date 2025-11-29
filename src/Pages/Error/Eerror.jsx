@@ -1,9 +1,14 @@
 import React from "react";
 import { Link } from "react-router";
+import Nav from "../../Components/Nav/Nav";
+import Fotter from "../../Components/Fotter/Fotter";
 
 export default function Eerror() {
   return (
-    <section className="flex flex-col  items-center  justify-center min-h-screen">
+    <section>
+      <Nav/>
+ <div className="flex flex-col  items-center  justify-center min-h-screen">
+
       <img src="/src/assets/png/error-404.png" alt="" />
       <div className="text font-display">
         <h3 className=" mt-5    font-semibold text-5xl">
@@ -18,6 +23,10 @@ export default function Eerror() {
           Go Back !
         </button>
       </Link>
+
+    </div>
+    <Fotter/>
     </section>
+   
   );
 }
