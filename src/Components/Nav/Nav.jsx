@@ -13,8 +13,8 @@ export default function Nav() {
         </div>
         <div className="links flex gap-5">
           <Link to={"/"}>Home</Link>
-          <Link to={""}>Apps</Link>
-          <Link to={""}>Installation</Link>
+          <Link to={"/App"}>Apps</Link>
+          <Link to={"/Installation"}>Installation</Link>
         </div>
         <div className="right"> <Link to={"https://github.com/Nafiz-Nasim/Hero-IO"}>
                 <button className="btn  px-5 py-3 mt-3  text-white bg-linear-to-r from-[#632EE3] to-[#9F62F2]">
